@@ -18,7 +18,7 @@ Webcam → Python (OpenCV + MediaPipe) → USB serial → Arduino → Servos →
 - Elegoo UNO R3 (Arduino Uno compatible)
 - 5 × MG996R servos (wrist, thumb, index, middle, ring + pinky)
 - 1 × micro servo (thumb rotation)
-- AA battery pack for the large servos, breadboard, and jumper wires
+- 4 × AA battery holder (6V) for the large servos, breadboard, and jumper wires
 - 0.6 mm fishing line for the tendons and 3 mm elastic cord to spring the fingers back open
 - Any webcam OpenCV can open (a laptop's built-in camera works)
 
